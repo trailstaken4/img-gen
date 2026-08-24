@@ -1,0 +1,207 @@
+{
+  "name": "smoke",
+  "base": "a lone fishing boat moored in a tidal estuary at low water",
+  "guidance": "no text or lettering anywhere in the image; no people",
+  "createdAt": "2026-08-24T04:24:38.860Z",
+  "generation": 1,
+  "niches": [
+    {
+      "id": "n1",
+      "label": "Deep Space Macro",
+      "direction": "The hull fills the frame against a void of stars, turning the low-water mudflats into a glowing orbital ring."
+    },
+    {
+      "id": "n2",
+      "label": "Noir Silhouette Study",
+      "direction": "High contrast ink wash renders the boat as a jagged shadow line against a monochromatic sky reflecting the tides edge."
+    },
+    {
+      "id": "n3",
+      "label": "Dawn Scale Map",
+      "direction": "Aerial orthographic view flattens the estuary geography into pastel contours, reducing the lone vessel to a tiny navigational marker."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "c1",
+      "niche": "n1",
+      "gen": 1,
+      "prompt": "A lone fishing boat moored in a tidal estuary at low water where the hull dominates the entire frame, appearing as a massive structure against an infinite void of twinkling stars. The exposed mudflats below do not reflect ambient sky light but instead glow with the intense, directional luminescence of an orbital ring, suggesting the ship rests within a gravitational well. Rendered in deep space macro photography with extreme depth-of-field, the camera is positioned extremely close to the gunwale to distort scale and emphasize the texture of weathered fiberglass contrasting against the shimmering, star-dusted ground plane. The color palette shifts from cool cosmic blues and violets in the upper void to warm, bioluminescent golds and ambers where the mud meets the hull, creating a sharp horizon line between the terrestrial glow and celestial darkness. Specific lens flares streak across the starfield, distorting points of light as they pass through the waterline, while the boat's shadow stretches elongated and thick across the glowing flats to anchor the composition without any presence of human figures or visible lettering on the vessel itself.",
+      "baseVersion": 1,
+      "image": "c1.png",
+      "seed": 1692847504,
+      "elo": 1224,
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "notes": [
+        {
+          "kind": "liked",
+          "text": "the water surface reads convincingly",
+          "gen": 1
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "niche": "n1",
+      "gen": 1,
+      "prompt": "A lone fishing boat moored in a tidal estuary at low water where the hull completely fills the vertical frame, presenting as a solid, massive block against an infinite void of scattered stars. The exposed mudflats below do not reflect ambient sky light but instead act as a continuous, glowing orbital ring that curves gently around the vessel's base, suggesting the ship rests within a localized gravitational well. Rendered in deep space macro photography with extreme depth-of-field, the camera is positioned directly overhead at a ninety-degree angle to flatten perspective and emphasize the geometric rigidity of the boat contrasting against the fluid, shimmering star-dusted ground plane. The color palette shifts from deep cosmic indigos and electric purples in the upper void to warm, bioluminescent oranges and burnt siennas where the mud meets the hull, creating a sharp horizon line between the terrestrial glow and celestial darkness. Distinct star clusters drift behind the silhouette while the boat's shadow remains flat and uniformly dark across the glowing flats to anchor the composition without any presence of human figures or visible lettering on the vessel itself.",
+      "baseVersion": 1,
+      "image": "c2.png",
+      "seed": 884717237,
+      "elo": 1189,
+      "wins": 1,
+      "losses": 2,
+      "draws": 0
+    },
+    {
+      "id": "c3",
+      "niche": "n2",
+      "gen": 1,
+      "prompt": "A high-contrast ink wash rendering depicts a lone fishing boat moored in a tidal estuary at low water, where the vessel appears as a jagged shadow line cutting sharply against a monochromatic sky that mirrors the receding tide edge. The palette is restricted to deep charcoal blacks and varying shades of wet slate gray, creating a dramatic interplay between the matte finish of the hull and the slightly glossy surface of the surrounding water. Light source originates from a single, off-center position high above, casting long, distorted reflections that stretch the boat's form across the mudflats while keeping details within the silhouette ambiguous and textural. The composition emphasizes negative space in the upper two-thirds to isolate the vessel, with ripples breaking gently around the stern to suggest movement despite the stillness. Rendered in a style reminiscent of traditional calligraphy ink trapped between brushstrokes, the image focuses on the raw geometry of the scene where the horizon dissolves into the waterline. Every element contributes to a study of form and shadow without relying on atmospheric haze or color variation, ensuring the subject remains defined by its edge rather than interior detail.",
+      "baseVersion": 1,
+      "image": "c3.png",
+      "seed": 1494198290,
+      "elo": 1166,
+      "wins": 0,
+      "losses": 3,
+      "draws": 0,
+      "notes": [
+        {
+          "kind": "liked",
+          "text": "strong silhouette",
+          "gen": 1
+        },
+        {
+          "kind": "disliked",
+          "text": "too flat and grey",
+          "gen": 1
+        },
+        {
+          "kind": "liked",
+          "text": "Close up is good",
+          "gen": 1
+        },
+        {
+          "kind": "disliked",
+          "text": "Too much of an illustration",
+          "gen": 1
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "niche": "n2",
+      "gen": 1,
+      "prompt": "A high-contrast ink wash rendering depicts a lone fishing boat moored in a tidal estuary at low water, where the vessel appears as a jagged shadow line cutting sharply against a monochromatic sky that mirrors the receding tide edge but utilizes a split-palette technique of matte charcoal hulls contrasting with luminous, wet silver mudflats. The light source originates from a low angle on the horizon plane, creating elongated, fragmented reflections that stretch vertically up the vertical edges of the frame while preserving the boat's form as a dense, near-black silhouette. Composition emphasizes a tight, framed crop where the top border is close to the waterline, compressing the sky into thin bands of gray that hint at cloud texture rather than vast negative space, forcing the eye to trace the irregular perimeter of the hull against the flat expanse below. Rendered with a style reminiscent of rapid charcoal smudges on damp paper, the image focuses on the raw geometry where the horizon dissolves into sharp, crystalline water edges rather than soft gradients, ensuring the subject remains defined by its crisp edge and textural weight without relying on atmospheric haze or interior detail.",
+      "baseVersion": 1,
+      "image": "c4.png",
+      "seed": 1361208185,
+      "elo": 1176,
+      "wins": 0,
+      "losses": 2,
+      "draws": 0
+    },
+    {
+      "id": "c5",
+      "niche": "n3",
+      "gen": 1,
+      "prompt": "Aerial orthographic map view captures a lone fishing boat moored in a tidal estuary at low water, flattening the geography into sweeping pastel contours of ochre and pale teal. The vessel appears as a diminutive navigational marker, its hull defined not by reflection but by precise chart-like hatching against the exposed mudflats that stretch outward like textured veins. Soft morning light diffuses evenly from above, eliminating harsh shadows while rendering the water's edge as a series of concentric rings where deeper currents meet the shallows. The composition treats the estuary as a topological diagram rather than a photographic scene, emphasizing the relationship between the tiny boat and the vast, low-lying landform surrounding it. Specific attention is paid to the grid-like structure of submerged channels visible through the semi-transparent surface, with the boat's mast acting as a single vertical anchor point in this two-dimensional expanse where distance is suggested by contour spacing rather than perspective distortion. Every element exists within the flattened plane, creating a schematic clarity that reduces the chaos of nature into an orderly survey of the tidal zone at the moment the water recedes.",
+      "baseVersion": 1,
+      "image": "c5.png",
+      "seed": 753166665,
+      "elo": 1234,
+      "wins": 3,
+      "losses": 0,
+      "draws": 0
+    },
+    {
+      "id": "c6",
+      "niche": "n3",
+      "gen": 1,
+      "prompt": "Direct overhead satellite perspective surveys a lone fishing boat anchored in a tidal estuary during low tide, compressing the landscape into sharp geometric zones of muted sage and dusty rose. The vessel is rendered as a distinct navigational token, its hull distinguished by a fine cross-hatch texture that contrasts with the smooth, undulating bands of exposed mudflats radiating outward like printed circuitry. Sunlight strikes perpendicularly from directly above, minimizing shadows while highlighting the crisp separation between submerged channels and dry land through a palette reminiscent of a weathered topographical chart. The composition prioritizes cartographic precision over naturalistic detail, treating the water's retreat as a series of measured intervals marked by faint color gradients that deepen near the distant shorelines. Submerged structures appear as ghostly outlines beneath the semi-clear surface, grounding the tiny boat in a vast, orderly expanse where scale is dictated by the repetition of linear landforms rather than traditional vanishing points. This view transforms the organic complexity of the estuary into a structured grid, emphasizing the boat's role as a solitary coordinate within a meticulously plotted system of tides and contours.",
+      "baseVersion": 1,
+      "image": "c6.png",
+      "seed": 265216740,
+      "elo": 1211,
+      "wins": 2,
+      "losses": 1,
+      "draws": 0,
+      "notes": [
+        {
+          "kind": "liked",
+          "text": "Actually a fishing boat",
+          "gen": 1
+        }
+      ]
+    }
+  ],
+  "votes": [
+    {
+      "a": "c1",
+      "b": "c3",
+      "winner": "a",
+      "at": "2026-08-24T04:43:51.500Z",
+      "notes": {
+        "scope": "local",
+        "winnerLiked": "the water surface reads convincingly",
+        "winnerDisliked": "",
+        "loserLiked": "strong silhouette",
+        "loserDisliked": "too flat and grey"
+      }
+    },
+    {
+      "a": "c2",
+      "b": "c6",
+      "winner": "b",
+      "at": "2026-08-24T04:49:24.228Z"
+    },
+    {
+      "a": "c4",
+      "b": "c5",
+      "winner": "b",
+      "at": "2026-08-24T04:49:37.226Z"
+    },
+    {
+      "a": "c5",
+      "b": "c2",
+      "winner": "a",
+      "at": "2026-08-24T04:49:44.713Z"
+    },
+    {
+      "a": "c6",
+      "b": "c1",
+      "winner": "b",
+      "at": "2026-08-24T04:49:50.917Z"
+    },
+    {
+      "a": "c2",
+      "b": "c4",
+      "winner": "a",
+      "at": "2026-08-24T04:49:55.741Z"
+    },
+    {
+      "a": "c5",
+      "b": "c3",
+      "winner": "a",
+      "at": "2026-08-24T04:50:02.784Z"
+    },
+    {
+      "a": "c6",
+      "b": "c3",
+      "winner": "a",
+      "at": "2026-08-24T04:51:08.069Z",
+      "notes": {
+        "scope": "local",
+        "winnerLiked": "Actually a fishing boat",
+        "winnerDisliked": "",
+        "loserLiked": "Close up is good",
+        "loserDisliked": "Too much of an illustration"
+      }
+    }
+  ],
+  "ledger": [],
+  "nextId": 7,
+  "baseVersion": 1
+}

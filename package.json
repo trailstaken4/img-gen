@@ -1,0 +1,8 @@
+{
+  "name": "img-gen",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Human-in-the-loop prompt evolution for Z-Image / Krea via Draw Things",
+  "bin": { "imgforge": "./bin/imgforge.js" },
+  "scripts": { "serve": "node server.js" }
+}
